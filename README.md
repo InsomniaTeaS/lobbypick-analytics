@@ -12,6 +12,8 @@ I used a CSV from the project to practice basic SQL and build a one-page Power B
 
 ## Dashboard
 
+![LobbyPick Power BI dashboard](power-bi/Dashboard.png)
+
 The dashboard includes:
 
 - 28 total games
@@ -30,6 +32,7 @@ Power BI file: [`power-bi/LobbyPick-Analytics.pbix`](power-bi/LobbyPick-Analytic
 - `data/games.csv` - game data used for the project
 - `sql/schema.sql` - table setup
 - `sql/queries.sql` - basic SQL queries used to explore the data
+- `power-bi/Dashboard.png` - dashboard preview
 - `power-bi/LobbyPick-Analytics.pbix` - finished Power BI report
 - `power-bi/dashboard.md` - dashboard layout and fields
 - `power-bi/measures.dax` - basic DAX measures
