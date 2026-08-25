@@ -2,21 +2,37 @@
 
 This is a small data project using part of the game catalog from LobbyPick, a Roblox game finder I built.
 
-I wanted to practice working with data from one of my own projects instead of using a random sample dataset. The CSV includes game details such as genre, group size, session length, device support, spending level, and private server availability.
+I used a CSV from the project to practice basic SQL and build a one-page Power BI dashboard. The data includes genre, group size, session length, device support, spending level, and private server availability.
 
-## What I used
+## Tools
 
 - SQL
-- CSV data
 - Power BI
+- CSV data
+
+## Dashboard
+
+The dashboard includes:
+
+- 28 total games
+- 21 games with free private servers
+- 18 low-spending games
+- 8.61 average maximum players
+- games by genre
+- games by session length
+- games by spending level
+- a session length filter
+
+Power BI file: [`power-bi/LobbyPick-Analytics.pbix`](power-bi/LobbyPick-Analytics.pbix)
 
 ## Files
 
 - `data/games.csv` - game data used for the project
 - `sql/schema.sql` - table setup
 - `sql/queries.sql` - basic SQL queries used to explore the data
-- `power-bi/measures.dax` - measures used in the dashboard
+- `power-bi/LobbyPick-Analytics.pbix` - finished Power BI report
 - `power-bi/dashboard.md` - dashboard layout and fields
+- `power-bi/measures.dax` - basic DAX measures
 
 ## Questions I looked at
 
@@ -25,8 +41,6 @@ I wanted to practice working with data from one of my own projects instead of us
 - Which games work for a group of four?
 - How are games split by session length?
 - How common are free private servers?
-- How many games are listed as low, medium, or high spending pressure?
-
-The Power BI dashboard uses the same CSV and shows a few basic totals and comparisons from the catalog.
+- How are games split by spending level?
 
 LobbyPick: https://lobbypick.com
