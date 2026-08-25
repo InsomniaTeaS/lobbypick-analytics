@@ -1,0 +1,7 @@
+Total Games = COUNTROWS(Games)
+
+Free Private Games = CALCULATE([Total Games], Games[free_private] = 1)
+
+Low P2W Games = CALCULATE([Total Games], Games[p2w] = "low")
+
+Average Max Players = AVERAGE(Games[max_players])
