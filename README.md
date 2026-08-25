@@ -15,6 +15,8 @@ I wanted to practice working with data from one of my own projects instead of us
 - `data/games.csv` - game data used for the project
 - `sql/schema.sql` - table setup
 - `sql/queries.sql` - basic SQL queries used to explore the data
+- `power-bi/measures.dax` - measures used in the dashboard
+- `power-bi/dashboard.md` - dashboard layout and fields
 
 ## Questions I looked at
 
@@ -25,6 +27,6 @@ I wanted to practice working with data from one of my own projects instead of us
 - How common are free private servers?
 - How many games are listed as low, medium, or high spending pressure?
 
-I am using the SQL results as the base for a simple Power BI dashboard.
+The Power BI dashboard uses the same CSV and shows a few basic totals and comparisons from the catalog.
 
 LobbyPick: https://lobbypick.com
