@@ -1,0 +1,29 @@
+game_id,title,genre,min_players,max_players,session_length,mobile,pc,console,no_vc,p2w,free_private
+brookhaven,Brookhaven RP,Roleplay,1,12,long,1,1,1,1,low,1
+blox-fruits,Blox Fruits,Action RPG,1,8,long,1,1,1,1,medium,0
+adopt-me,Adopt Me!,Collection,1,8,long,1,1,1,1,medium,1
+murder-mystery-2,Murder Mystery 2,Social deduction,2,12,quick,1,1,1,1,low,1
+tower-of-hell,Tower of Hell,Obby,1,12,medium,1,1,1,1,low,0
+doors,DOORS,Co-op horror,1,4,medium,1,1,1,1,low,1
+arsenal,Arsenal,Shooter,1,12,quick,1,1,1,1,low,1
+bedwars,BedWars,Team strategy,2,8,medium,1,1,1,0,medium,1
+rainbow-friends,Rainbow Friends,Story horror,1,8,medium,1,1,1,1,low,1
+piggy,Piggy,Escape horror,1,8,quick,1,1,1,1,low,1
+evade,Evade,Survival,2,12,quick,1,1,1,1,low,1
+natural-disaster,Natural Disaster Survival,Survival,1,12,quick,1,1,1,1,low,0
+pizza-place,Work at a Pizza Place,Social simulation,1,8,medium,1,1,1,1,low,1
+theme-park-tycoon,Theme Park Tycoon 2,Building,1,6,long,1,1,0,1,low,1
+build-a-boat,Build A Boat For Treasure,Building adventure,1,7,medium,1,1,1,1,low,1
+jailbreak,Jailbreak,Open-world action,1,8,long,1,1,1,0,medium,0
+bee-swarm,Bee Swarm Simulator,Collection simulator,1,6,long,1,1,0,1,medium,1
+royale-high,Royale High,Roleplay,1,8,long,1,1,0,1,medium,0
+bloxburg,Welcome to Bloxburg,Life simulation,1,8,long,1,1,0,1,medium,0
+driving-empire,Driving Empire,Driving,1,8,medium,1,1,1,1,medium,1
+dress-to-impress,Dress To Impress,Fashion competition,2,12,quick,1,1,1,1,medium,0
+fisch,Fisch,Fishing adventure,1,8,long,1,1,1,1,medium,1
+pressure,Pressure,Co-op horror,1,5,long,1,1,1,0,low,1
+epic-minigames,Epic Minigames,Party minigames,1,12,quick,1,1,1,1,low,1
+the-mimic,The Mimic,Story horror,1,5,long,1,1,1,0,low,1
+apeirophobia,Apeirophobia,Exploration horror,1,6,long,1,1,0,0,low,1
+flee-the-facility,Flee the Facility,Asymmetric escape,3,6,medium,1,1,1,1,low,1
+super-bomb-survival,Super Bomb Survival,Arcade survival,1,12,quick,1,1,1,1,low,1
